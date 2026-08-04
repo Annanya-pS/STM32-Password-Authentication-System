@@ -1,0 +1,3 @@
+../Core/Src/uart.c:6:6:UART_Send	1
+../Core/Src/uart.c:14:6:UART_ReceiveChar	1
+../Core/Src/uart.c:22:6:UART_ReceiveString	3

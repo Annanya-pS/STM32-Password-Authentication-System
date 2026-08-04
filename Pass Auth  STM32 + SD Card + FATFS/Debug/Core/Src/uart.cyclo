@@ -1,0 +1,7 @@
+../Core/Src/uart.c:27:6:UART_SendChar	1
+../Core/Src/uart.c:38:6:UART_SendString	1
+../Core/Src/uart.c:49:6:UART_NewLine	1
+../Core/Src/uart.c:57:6:UART_ClearScreen	1
+../Core/Src/uart.c:66:6:UART_PrintHeader	1
+../Core/Src/uart.c:79:6:UART_ReceiveChar	1
+../Core/Src/uart.c:94:6:UART_ReceiveString	7

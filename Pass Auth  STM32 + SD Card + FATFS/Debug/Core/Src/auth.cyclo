@@ -1,0 +1,2 @@
+../Core/Src/auth.c:37:6:AUTH_Init	2
+../Core/Src/auth.c:58:6:AUTH_Task	13

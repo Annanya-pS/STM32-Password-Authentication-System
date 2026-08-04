@@ -1,0 +1,4 @@
+../Core/Src/database.c:39:13:Database_Init	8	static
+../Core/Src/database.c:66:13:Database_UserExists	80	static
+../Core/Src/database.c:108:13:Database_VerifyUser	80	static
+../Core/Src/database.c:162:13:Database_RegisterUser	32	static
